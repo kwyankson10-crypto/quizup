@@ -1,5 +1,9 @@
 # QuizUp — quiz game
 
+<img src="docs/flyer.png" alt="quizup flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/quizup/releases/latest)**
+
 Vibrant violet multiple-choice quiz.
 
 ## Features
